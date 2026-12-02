@@ -156,6 +156,8 @@ async function loadStats(year) {
         `Minecart: <b>${(deltaStats["minecraft:custom"]["minecraft:minecart_one_cm"] / 100 / 1000).toFixed(2)}</b>km`,
         `Horse: <b>${(deltaStats["minecraft:custom"]["minecraft:horse_one_cm"] / 100 / 1000).toFixed(2)}</b>km`,
         `Pig: <b>${(deltaStats["minecraft:custom"]["minecraft:pig_one_cm"] / 100 / 1000).toFixed(2)}</b>km`,
+        `Nautilus: <b>${(deltaStats["minecraft:custom"]["minecraft:nautilus_one_cm"] / 100 / 1000).toFixed(2)}</b>km`,
+        `Happy Ghast: <b>${(deltaStats["minecraft:custom"]["minecraft:happy_ghast_one_cm"] / 100 / 1000).toFixed(2)}</b>km`,
         `Strider: <b>${(deltaStats["minecraft:custom"]["minecraft:strider_one_cm"] / 100 / 1000).toFixed(2)}</b>km`,
         `Swimming: <b>${(deltaStats["minecraft:custom"]["minecraft:swim_one_cm"] / 100 / 1000).toFixed(2)}</b>km`,
         `Climbing: <b>${(deltaStats["minecraft:custom"]["minecraft:climb_one_cm"] / 100 / 1000).toFixed(2)}</b>km`,
@@ -364,4 +366,4 @@ function displayName(str) {
       );
 }  
 
-loadStats(2025);
+loadStats(2026);

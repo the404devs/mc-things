@@ -3,6 +3,7 @@
     --background: #aab6c259;
     --background-alt: #00000080;
     --background-image: url("../img/2024-12-17_20.36.34_blur.png");
+    /* --background-image: url("../img/2024-12-17_12.42.03.png"); */
     --background-gradient: linear-gradient(0deg, #cae8ff 0%, #ffffff 90%);
     --border: rgba(255, 255, 255, 0.5);
     --border-alt: rgba(0, 0, 0, 0.25);
@@ -715,10 +716,11 @@ span.nodeArrow:last-of-type {
 .card img {
     /* width: 32px; */
     /* height: 32px; */
-    min-width: 10%;
-    flex-basis: 10%;
+    /* min-width: 10%; */
+    max-width: 60px;
+    /* flex-basis: 10%; */
     align-self: center;
-    padding: 2.5%;
+    padding: 15px;
     filter: drop-shadow(2px 2px 0 black);
     image-rendering: crisp-edges;
     /* background: black; */
@@ -735,6 +737,7 @@ span.nodeArrow:last-of-type {
     /* background: black; */
     display: flex;
     text-decoration: underline;
+    justify-content: space-between;
 }
 
 .card div {
@@ -881,4 +884,41 @@ div.header > a {
 div.typable {
     display: block;
     font-family: 'minecraft';
+}
+
+.link-container .criteria {
+    display: flex;
+    gap: 12px;
+    padding: 0px 10px;
+    width: 100%;
+    align-self: center;
+    justify-content: center;
+}
+
+span.advName {
+    font-weight: bold;
+    flex-basis: 40%;
+    text-wrap-mode: nowrap;
+    text-align: right;
+}
+span.advValue {
+    flex-basis: 40%;
+    text-decoration: none;
+}
+
+.card>span.advValue {
+    color: goldenrod;
+    font-weight: bold;
+    flex-basis: 35%;
+    text-align: right;
+    align-self: center;
+    padding: 15px 10px;
+}
+
+.card h4 {
+    font-weight: normal;
+    font-style: italic;
+    margin: 0 20px 10px 20px;
+    color: goldenrod;
+    flex-basis: 100%;
 }

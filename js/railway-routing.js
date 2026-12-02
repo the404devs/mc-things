@@ -209,7 +209,7 @@ const stations = [
     { id: "sandshear", label: "Sandshear", group: "purple" },
     { id: "oasis", label: "Oasis", group: "purple" },
     { id: "guardian", label: "Guardian Farm", group: "purple" },
-    // { id: "mesa", label: "Mining Mesa", group: "purple" },
+    { id: "mesa", label: "Mining Mesa", group: "purple" },
 ];
 
 const junctions = [
@@ -269,7 +269,7 @@ const edges = [
     { id:"43", from: "goat", to: "aurora", label: "321" },
     { id:"44", from: "goat", to: "eastport", label: "373" },
     { id:"45", from: "guardian", to: "aurora", label: "1154" },
-    // { id:"46", from: "sandshear", to: "mesa", label: "0", dashes: [10,10] },
+    { id:"46", from: "sandshear", to: "mesa", label: "1190", },
 ];
 
 
