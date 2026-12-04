@@ -418,6 +418,12 @@ button.button:hover span:after {
     background-color: var(--background-alt);
     width: 600px;
     backdrop-filter: var(--blur);
+    align-items: center;
+}
+
+.stat.sb {
+    justify-content: space-between;
+    width: -webkit-fill-available;
 }
 
 .stat.secondary {
@@ -886,41 +892,39 @@ div.typable {
     font-family: 'minecraft';
 }
 
-.link-container .criteria {
-    display: flex;
-    gap: 12px;
-    padding: 0px 10px;
-    width: 100%;
-    align-self: center;
-    justify-content: center;
-    border-top: 1px solid var(--border);
-    line-height: 40px;
-}
 
-span.advName {
-    font-weight: bold;
-    flex-basis: 40%;
-    text-wrap-mode: nowrap;
-    text-align: right;
-}
-span.advValue {
-    flex-basis: 40%;
-    text-decoration: none;
-}
 
-.card>span.advValue {
+span.fancy {
     color: goldenrod;
-    font-weight: bold;
-    flex-basis: 35%;
-    text-align: right;
-    align-self: center;
-    padding: 15px 10px;
-}
-
-.card h4 {
-    font-weight: normal;
     font-style: italic;
-    margin: 0 20px 10px 20px;
-    color: goldenrod;
-    flex-basis: 100%;
+}
+
+div.group {
+    flex-basis: 50%;
+    max-width: 50%;
+    margin-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* .stat .group img {
+    flex-basis: 20%;
+} */
+
+.stat.sb > b {
+    flex-basis: 30%;
+    margin: 0;
+    text-align: right;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+
+
+.stat .group h3 {
+    text-wrap-mode: nowrap;
+}
+
+.column.wide .stat {
+    width: -webkit-fill-available;
 }
